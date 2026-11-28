@@ -1,13 +1,13 @@
 'use strict';
 
-// ★ここを自分の「好きなもの」と自己紹介コメントに書き換えるとオリジナルになります！
+// ★ここを自分の「好きなもの」にする！
 const ITEMS = [
-  { emoji: '☕', name: 'カフェラテ', score: 10, comment: 'カフェラテが好きで、よく作業のお供に飲んでいます！' },
-  { emoji: '💻', name: 'プログラミング', score: 15, comment: 'HTML/CSS/JSで動くものを作るのが楽しいです！' },
-  { emoji: '🎬', name: '映画鑑賞', score: 10, comment: '休日は映画館でじっくり映画を観るのが好きです。' },
-  { emoji: '🍖', name: 'BBQ', score: 15, comment: 'みんなでワイワイ集まるイベントやBBQが大好き！' },
-  { emoji: '🍰', name: '甘いもの', score: 10, comment: '頑張った日のご褒美スイーツは欠かせません。' },
-  { emoji: '⚡', name: '寝不足', score: -15, comment: 'うわっ、寝不足！夜ふかしには気をつけます…！' }
+  { emoji: '☕', name: 'コーヒー', score: 10, comment: 'コーヒーが好きで、毎朝飲んでいる！' },
+  { emoji: '🥐', name: 'パン', score: 15, comment: '塩パンがパンの中で一番好き！！' },
+  { emoji: '🎬', name: '映画鑑賞', score: 10, comment: 'ディズニー映画とか見るの大好き！' },
+  { emoji: '🥶', name: '寒い', score: -15, comment: '風邪をひいてしまった……休憩が必要だ' },
+  { emoji: '🍰', name: 'ケーキ', score: 15, comment: 'スイーツは別腹！' },
+  { emoji: '⚡', name: '寝不足', score: -5, comment: 'うわっ、寝不足！夜ふかしには気をつけます…！' }
 ];
 
 const gameArea = document.getElementById('game-area');
