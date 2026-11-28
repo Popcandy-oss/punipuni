@@ -5,15 +5,16 @@
 }
 
 :root {
-  --bg: #f7f8fc;
+  --bg: #f4faf7;
   --card: #ffffff;
-  --text: #222638;
-  --subtext: #5d647b;
-  --primary: #4f6df5;
-  --primary-dark: #3b55d4;
-  --accent: #ff7a59;
-  --border: #e4e8f2;
+  --text: #1c2e26;
+  --subtext: #536b60;
+  --primary: #2a9d6e;
+  --primary-dark: #1f7d56;
+  --accent: #f4a261;
+  --border: #d7ece2;
 }
+
 
 body {
   font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
@@ -23,7 +24,7 @@ body {
 }
 
 .hero {
-  background: linear-gradient(135deg, #4f6df5, #7b92ff);
+ background: linear-gradient(135deg, #2a9d6e, #57bfa0);
   color: #fff;
   text-align: center;
   padding: 56px 20px 64px;
