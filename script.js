@@ -21,7 +21,7 @@ const startBtn = document.getElementById('start-btn');
 const itemCommentEl = document.getElementById('item-comment');
 
 let score = 0;
-let timeLeft = 20;
+let timeLeft = 25;
 let isPlaying = false;
 let playerX = 0;
 let activeItems = [];
@@ -92,7 +92,7 @@ function spawnItem() {
   gameArea.appendChild(el);
 
   // 残り時間が少なくなるほど少し速くなる
-  const speedBonus = (20 - timeLeft) * 0.08;
+  const speedBonus = (25 - timeLeft) * 0.07;
   activeItems.push({
     el,
     x,
@@ -156,10 +156,10 @@ function gameLoop() {
 function startGame() {
   // 初期化
   score = 0;
-  timeLeft = 20;
+  timeLeft = 25;
   isPlaying = true;
   scoreEl.textContent = '0';
-  timeEl.textContent = '20';
+  timeEl.textContent = '25';
   itemCommentEl.textContent = '好きなものをキャッチしてね！';
 
   activeItems.forEach((item) => item.el.remove());
@@ -169,7 +169,7 @@ function startGame() {
   initPlayerPosition();
 
   spawnItem();
-  spawnTimerId = setInterval(spawnItem, 650);
+  spawnTimerId = setInterval(spawnItem, 450);
 
   countdownTimerId = setInterval(() => {
     timeLeft -= 1;
