@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Profile & Mini Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <p class="badge">PORTFOLIO & PROFILE</p>
+    <h1>こんにちは、<span class="accent">ぷに</span>です！</h1>
+    <p class="subtitle">
+      ものづくりと新しいことが好きな学生です。<br />
+      ページの下にあるミニゲームで、私の「好きなもの」をキャッチしてみてください！
+    </p>
+  </header>
+
+  <main class="container">
+    <!-- 自己紹介カード -->
+    <section class="card profile-card">
+      <h2>About Me</h2>
+      <ul class="profile-list">
+        <li><strong>学年：</strong>１年</li>
+        <li><strong>興味・関心：</strong>Web制作 / 料理・お菓子作り</li>
+        <li><strong>マイブーム：</strong>たくさんの種類のパンを作ること</li>
+        <li><strong>ひとこと：</strong>見て触って楽しいWebページを目指して作りました！</li>
+      </ul>
+    </section>
+
+    <!-- ミニゲームセクション -->
+    <section class="card game-card">
+      <div class="game-header">
+        <h2>ミニゲーム：好きなものキャッチ！</h2>
+        <p class="game-desc">
+          上から落ちてくる「私の好きなもの」をカゴでキャッチしよう！（制限時間：20秒）<br />
+          ※たまに混ざる「苦手なもの（⚡）」を避けると高スコアが狙えます。
+        </p>
+      </div>
+
+      <!-- ステータス表示 -->
+      <div class="status-bar">
+        <div class="status-box">
+          <span class="label">SCORE</span>
+          <span id="score" class="value">0</span>
+        </div>
+        <div class="status-box">
+          <span class="label">TIME</span>
+          <span id="time" class="value">20</span>
+        </div>
+        <div class="status-box">
+          <span class="label">BEST</span>
+          <span id="best-score" class="value">0</span>
+        </div>
+      </div>
+
+      <!-- ゲーム画面 -->
+      <div id="game-area" class="game-area" aria-label="ミニゲーム画面">
+        <div id="player" class="player">🧺</div>
+
+        <!-- スタート・リザルト重ね表示 -->
+        <div id="overlay" class="overlay">
+          <h3 id="overlay-title">好きなものを集めよう！</h3>
+          <p id="overlay-message">
+            PCは「← →」キーまたはマウス移動、<br />
+            スマホは画面タッチでカゴを動かせます。
+          </p>
+          <button id="start-btn" class="btn">ゲームスタート</button>
+        </div>
+      </div>
+
+      <!-- キャッチ時の自己紹介コメント表示 -->
+      <div class="comment-box">
+        <span class="comment-tag">ひとことメモ</span>
+        <p id="item-comment">ゲームを始めると、キャッチしたアイテムの豆知識が出ます！</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Your Name</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
