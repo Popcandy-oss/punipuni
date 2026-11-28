@@ -195,9 +195,9 @@ function endGame() {
   }
 
   let rankMessage = '遊んでくれてありがとうございます！';
-  if (score >= 180) {
+  if (score >= 250) {
     rankMessage = 'すごい！私のことを完璧に理解してくれています！';
-  } else if (score >= 100) {
+  } else if (score >= 140) {
     rankMessage = 'ナイスキャッチ！かなり気が合いそうです！';
   }
 
