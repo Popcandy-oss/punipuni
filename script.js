@@ -25,9 +25,12 @@ let timeLeft = 25;
 let isPlaying = false;
 let playerX = 0;
 let activeItems = [];
+let caughtCounts = {}; // ★追加：アイテムごとの取得数
 let spawnTimerId = null;
 let countdownTimerId = null;
 let animationFrameId = null;
+
+const resultBreakdown = document.getElementById('result-breakdown'); // ★追加
 
 // ベストスコアの読み込み
 const STORAGE_KEY = 'profile_catch_game_best';
@@ -133,9 +136,14 @@ function gameLoop() {
       itemRect.right >= playerRect.left &&
       itemRect.left <= playerRect.right;
 
-    if (isHit) {
+   if (isHit) {
       score += item.data.score;
       scoreEl.textContent = String(score);
+
+      // ★アイテムごとの取得数をカウント
+      const itemName = item.data.name;
+      caughtCounts[itemName] = (caughtCounts[itemName] || 0) + 1;
+
       itemCommentEl.textContent = `【${item.data.emoji} ${item.data.name}】${item.data.comment}`;
       showScorePopup(item.x, item.y, item.data.score);
       item.el.remove();
@@ -158,6 +166,7 @@ function startGame() {
   score = 0;
   timeLeft = 25;
   isPlaying = true;
+  caughtCounts = {}; // ★リセット
   scoreEl.textContent = '0';
   timeEl.textContent = '25';
   itemCommentEl.textContent = '好きなものをキャッチしてね！';
@@ -187,6 +196,16 @@ function endGame() {
   clearInterval(spawnTimerId);
   clearInterval(countdownTimerId);
   cancelAnimationFrame(animationFrameId);
+  
+  // ★キャッチしたアイテムの内訳を表示
+  resultBreakdown.innerHTML = '';
+  ITEMS.forEach((item) => {
+    const count = caughtCounts[item.name] || 0;
+    const li = document.createElement('li');
+    li.textContent = `${item.emoji} ${item.name}：${count}個`;
+    resultBreakdown.appendChild(li);
+  });
+  resultBreakdown.classList.remove('hidden');
 
   if (score > bestScore) {
     bestScore = score;
