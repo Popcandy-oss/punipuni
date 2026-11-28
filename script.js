@@ -1,6 +1,5 @@
 'use strict';
 
-// ★ここを自分の「好きなもの」にする！
 const ITEMS = [
   { emoji: '☕', name: 'コーヒー', score: 10, comment: 'コーヒーが好きで、毎朝飲んでいる！' },
   { emoji: '🥐', name: 'パン', score: 15, comment: '塩パンがパンの中で一番好き！！' },
