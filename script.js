@@ -6,7 +6,7 @@ const ITEMS = [
   { emoji: '🎬', name: '映画鑑賞', score: 10, comment: 'ディズニー映画とか見るの大好き！' },
   { emoji: '🥶', name: '寒い', score: -15, comment: '風邪をひいてしまった……休憩が必要だ' },
   { emoji: '🍰', name: 'ケーキ', score: 15, comment: 'スイーツは別腹！' },
-  { emoji: '⚡', name: '寝不足', score: -5, comment: 'うわっ、寝不足！夜ふかしには気をつけます…！' }
+  { emoji: '💤', name: '寝不足', score: -5, comment: 'うわっ、寝不足！夜ふかしには気をつけます…！' }
 ];
 
 const gameArea = document.getElementById('game-area');
